@@ -1,0 +1,20 @@
+body {
+    background-color: pink !important; 
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif !important;
+}
+
+card-body {
+    background-color: ghostwhite;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
